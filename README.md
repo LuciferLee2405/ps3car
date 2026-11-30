@@ -1,9 +1,21 @@
 # ps3car
 
-![GitHub License](https://img.shields.io/github/license/kreier/ps3car)
-![GitHub Release](https://img.shields.io/github/v/release/kreier/ps3car)
+![GitHub License](https://img.shields.io/github/license/LuciferLee2405/ps3car)
+![GitHub Release](https://img.shields.io/github/v/release/LuciferLee2405/ps3car)
 
-Controlling a robot car with a PS3 Dualshock controller
+## English
+
+Controlling a robot car with a PS3 Dualshock controller.
+
+## Progress 2026-11-30
+
+Tai made the PS2 controller connect and work! Interestingly it does not work on the old assigned pins from [T300](https://marie-curie-stem.github.io/T300/) but he needed to connect the analog pins A0 to A3 with the Arduino Leonardo.
+
+![new robot](docs/2026-robot.jpg)
+
+<img src="docs/display1.jpg" width="49%"> <img src="docs/display2.jpg" width="49%">
+
+<img src="docs/display3.jpg" width="49%"> <img src="docs/display4.jpg" width="49%">
 
 ## Vision
 
@@ -55,4 +67,15 @@ To follow, written by Tai
 
 ## Signed out hardware
 
-Tai received a PS3 controller, a working T-Display with ESP32 and 4 MB flash, and a multimeter on 2026/11/23 at Hung Vuong 1.
+Tai received on 2026/11/23 at Hung Vuong 1:
+
+- an original PS3 controller
+- a working T-Display with ESP32 and 4 MB flash
+- a multimeter on 2026/11/23 at Hung Vuong 1.
+
+He already has:
+
+- a caterpillar tank drivebase with Arduino Leonardo and motorshield
+- a PS2 controller and wireless receiver
+- powered by two 18650 batteries
+- a small robotic arm from 3mm arcylic with 4 server motors
