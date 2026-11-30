@@ -50,7 +50,7 @@ T-Display gửi dữ liệu từ tay cầm qua kết nối serial đến Arduino
 
 ### Ngày 30/11/2026 – T-Display kết nối với Arduino Leonardo qua serial 9600 baud
 
-Ban đầu, chúng ta chưa thể kết nối tay cầm DualShock 2 với T-Display. Tuy nhiên, chúng ta đã tạo được chương trình để T-Display gửi các tín hiệu điều khiển giả lập đến Arduino.
+Ban đầu, chúng ta chưa thể kết nối tay cầm DualShock 3 với T-Display. Tuy nhiên, chúng ta đã tạo được chương trình để T-Display gửi các tín hiệu điều khiển giả lập đến Arduino.
 
 Arduino đã nhận được các tín hiệu này và hiển thị chúng trên màn hình LCD 1602.
 
@@ -77,9 +77,9 @@ Mạch chia điện áp giúp giảm tín hiệu HIGH 5 V từ Arduino xuống k
 
 Tai đã sử dụng đồng hồ vạn năng để đo các kết nối và ghi lại kết quả trong ba commit:
 
-- 1ad2eb2
-- d899144
-- e3112ee
+- [1ad2eb2](https://github.com/LuciferLee2405/ps3car/commit/1ad2eb29e4c8d18f283471ee0e66b064da41c568)
+- [d899144](https://github.com/LuciferLee2405/ps3car/commit/d899144931cb62ce9f479b8b9a92c21f4a9ee625)
+- [e3112ee](https://github.com/LuciferLee2405/ps3car/commit/e3112ee52a971ac9aedc6e574514ba426c9399a6)
 
 ### Cải thiện kết nối ngày 30/11/2026
 
@@ -139,7 +139,7 @@ Tai made the PS2 controller connect and work! Interestingly it does not work on 
 
 The robot car is controlled with the PS3 controller to the T-Display, which sends the signals as 9600 baud serial to the Arduino. This way we only need 2 wires and have enough pins to also control the robot arm with 4 servos. As seen above, with the PS2 controller we can already control the robot slow and fast!
 
-## Documentation
+## Hardware and Wiring
 
 Tai is testing the 1kOhm/2kOhm of the motorshield to confirm the ESP32 is not destroyed by the 5 Volt signals of the Arduino.
 
@@ -165,7 +165,7 @@ TBD.
 
 ### 2026-11-30 T-Display connects to the Arduino Leonardo over 9600bps serial
 
-We could not yet get the Dualshock 2 controller to connect to the T-Display. But we created a program for the T-Display to send possible controller input signals to the Arduino. And the Arduino was showing the received control signals on the 1602 LCD display. Below is the code:
+We could not yet get the Dualshock 3 controller to connect to the T-Display. But we created a program for the T-Display to send possible controller input signals to the Arduino. And the Arduino was showing the received control signals on the 1602 LCD display. Below is the code:
 
 ``` c
 #include <Wire.h>
@@ -462,7 +462,7 @@ And the software not only gives analog speed control (slow forward/backward with
 
 ### 2026-11-23 Connecting the PS3 controller to the T-Display
 
-You need the [SixAxis Pair tool](https://sixaxispairtool.en.lo4d.com/windows) to read the Bluetooth MAC address of your DualShock 2 controller - or change it. After doing so we managed to connect and display the results on the T-Display:
+You need the [SixAxis Pair tool](https://sixaxispairtool.en.lo4d.com/windows) to read the Bluetooth MAC address of your DualShock 3 controller - or change it. After doing so we managed to connect and display the results on the T-Display:
 
 ![Success](docs/ps3car_1.jpg)
 
@@ -671,11 +671,12 @@ void loop() {
     lastDraw = millis();
     updateControllerData();
   }
-}```
+}
+```
 
 Now we need to send these signals to the Arduino. And there interpret it and use it to drive the motors.
 
-## Signed out hardware
+## Supplied hardware
 
 Tai received on 2026/11/23 at Hung Vuong 1:
 
